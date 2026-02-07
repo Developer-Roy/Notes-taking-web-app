@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note taking</title>
+    <!-- css style link  -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- boxicon for icons  -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="container">
+        <div class="welcomescreen" id="welcomeScreen">
+            <div class="logo">
+                <img src="./assets/notepad_16854387.png" alt="">
+            </div>
+            <div class="welcomeText">
+                <h1>Your Thoughts Deserve a <span>Place .</span> </h1>
+                <p>A sleek, easy-to-use note app that keeps your ideas, tasks, and inspirations in perfect flow.</p>
+            </div>
+            <div class="input-section">
+                <input type="text" placeholder="your name..." id="inputUserName">
+                <button id="getStarted">
+                    <i class='bx bx-chevrons-right'></i>
+                    Get started
+                </button>
+            </div>
+
+            <div class="styleBg">
+                <span>Your daily-use digital friend.</span>
+            </div>
+        </div>
+
+        <!-- notes taking screen / main screen  -->
+        <div class="mainScreen" id="notesScreen">
+            <div class="header">
+                <div id="welcomeMessage"></div>
+                <div id="currDate"></div>
+            </div>
+            <div class="switchBtn">
+                <button class="notes">Notes</button>
+                <button class="tasks">Tasks</button>
+            </div>
+
+            <div class="noteFinder">
+                <input type="text" placeholder="Title" id="inputTitle">
+                <textarea id="textField" placeholder="subtitle"></textarea>
+                <button id="addNotes"><i class='bx bx-plus'></i> Add Notes</button>
+            </div>
+
+            <!-- all results goes here...  -->
+            <div class="results">
+                <ul id="node-list">
+                    <p id="notHide">Your Notes</p>
+                    <p id="hide">No notes yet</p>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
